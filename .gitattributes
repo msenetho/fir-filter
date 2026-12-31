@@ -1,0 +1,3 @@
+# Keep archived evidence and test data byte-for-byte (no line-ending conversion)
+results/**  -text
+*.dat       -text

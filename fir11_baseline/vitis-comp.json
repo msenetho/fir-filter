@@ -1,0 +1,13 @@
+{
+  "name": "fir11_baseline",
+  "type": "HLS",
+  "configuration": {
+    "componentType": "HLS",
+    "configFiles": [
+      "hls_config.cfg"
+    ],
+    "work_dir": "fir"
+  },
+  "useSysrootToolchain": false,
+  "templateFlow": "VITIS"
+}

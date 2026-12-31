@@ -1,0 +1,13 @@
+{
+  "name": "fir11_axi",
+  "type": "HLS",
+  "configuration": {
+    "componentType": "HLS",
+    "configFiles": [
+      "hls_config.cfg"
+    ],
+    "work_dir": "fir11_axi"
+  },
+  "useSysrootToolchain": false,
+  "templateFlow": "VITIS"
+}
